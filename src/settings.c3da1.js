@@ -1,1 +1,0 @@
-window._CCSettings={platform:"web-mobile",groupList:["default","battle"],collisionMatrix:[[true],[false,false]],hasResourcesBundle:true,hasStartSceneBundle:false,remoteBundles:[],subpackages:[],launchScene:"db://assets/scene/startScene.fire",orientation:"",jsList:[],bundleVers:{internal:"52d36",resources:"8fb10",Sound:"3f64c",main:"0f9a9"}};
